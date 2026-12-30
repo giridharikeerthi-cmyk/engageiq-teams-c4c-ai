@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================
+# EngageIQ Project
+# ==========================
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Microsoft Teams transcripts
+meeting_transcript.vtt
+transcripts/
+*.vtt
+
+# AI-generated meeting summaries
+meeting_summary.json
+summaries/
+
+# Local application logs
+*.log
+
+# Local test files containing sensitive data
+test_data/
