@@ -1,0 +1,6 @@
+Flask
+requests
+msal
+ollama
+python-dotenv
+ngrok
