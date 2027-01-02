@@ -13,3 +13,5 @@ Implementation steps:
 7.Stored the response in a custom Appointment extension field called meeting summary
 
 The Flask application is hosted locally during development and exposed through an HTTPS endpoint using ngrok. 
+
+Implementation limitation: The current proof of concept uses configured meeting identifiers. Dynamic meeting identification using the C4C CollaborationURL is planned for a future version.
