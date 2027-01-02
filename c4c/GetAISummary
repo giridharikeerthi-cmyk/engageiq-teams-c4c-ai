@@ -1,1 +1,53 @@
+import ABSL;
+import AP.PC.ActivityManagement.Global;
+
+
+var ScenarioName = "Your communication scenario name";
+var ServiceName = "Your wsid name";";
+var HttpMethod = "POST";
+var HttpResource = "";
+var ContentType="application/json";
+var HeaderParameter : collectionof NameAndValue;
+
+var meeting_id = "Your microsoft teams meeting id";
+
+var user_id = "your entra user id";
+
+// start forming json body for post method with meeting id and user id
+var Bodyenclosure_Top = "{";
+var userid = "\"user_id\": + "\"" + user_id + "\"" + ",";
+var meeting = "\"meeting_id\":" + "\"" + meeting_id + "\"" + "\n";
+var Bodyenclosure_Bottom = "}";
+
+var jsonbody1 = Bodyenclosure_Top + userid;
+var jsonbody2 = meeting + Bodyenclosure_Bottom;
+var json = jsonbody1 + jsonbody2;
+
+//form the header parameters
+var HeaderParameterEntry : NameAndValue;
+HeaderParameterEntry.Name = "Content-Type";
+HeaderParameterEntry.Value = "application/json";
+
+//add the above header parameter to the collection
+HeaderParameter.Add(HeaderParameterEntry);
+
+var URL_Parameter : collectionof NameAndValue;
+var URLParameterEntry : NameAndValue;
+
+//make the rest service call
+var ws_result = WebserviceUtilities.ExecuteRESTService(ScenarioName , ServiceName , HttpMethod, HttpResource , URLParameter , HeaderParameter , ContentType , json);
+var code = ws_result.Code;
+
+//store the response in a variable
+var response = ws_result.Content;
+
+
+if(code == "201"|| code == "202")
+{
+//store the response in a custom field in appointment bo
+this.GetFirst().ZMeetingSummary=response;
+}
+
+
+
 
