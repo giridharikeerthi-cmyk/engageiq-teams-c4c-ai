@@ -4,12 +4,12 @@ The action invokes an external REST web service configured through a communicati
 
 Implementation steps:
 
-Created an external REST web service integration in SAP Cloud Application Studio.
-Configured the communication scenario and arrangement.
-Developed a custom Appointment action using ABSL.
-Constructed a JSON payload containing the Microsoft Teams meeting ID and Microsoft Entra user ID.
-Invoked the Python Flask API using WebServiceUtilities.ExecuteRESTService().
-Received the AI-generated meeting summary.
-Stored the response in a custom Appointment extension field.
+1.Created an external REST web service integration in SAP Cloud Application Studio.
+2.Configured the communication scenario and arrangement.
+3.Developed a custom Appointment action using ABSL.
+4.Constructed a JSON payload containing the Microsoft Teams meeting ID and Microsoft Entra user ID in the action script.
+5.Invoked the Python Flask API using WebServiceUtilities.ExecuteRESTService().
+6.Received the AI-generated meeting summary.
+7.Stored the response in a custom Appointment extension field called meeting summary
 
-The Flask application is hosted locally during development and exposed through an HTTPS endpoint using ngrok.
+The Flask application is hosted locally during development and exposed through an HTTPS endpoint using ngrok. 
