@@ -1,1 +1,26 @@
+{
+    "status": "SUCCESS",
+    "summary": {
+        "action_items": [
+            {
+                "assignee": "Solutions architect",
+                "task": "Follow-up with Rowan on the security checklist"
+            },
+            {
+                "assignee": "Sales Rep",
+                "task": "Send revised pricing tier to Sarah by 5:00 today"
+            }
+        ],
+        "customer_requirements": [],
+        "meeting_summary": "The meeting reviewed the progress of the Apex Global Enterprise Opportunity, currently in the proposal stage with an estimated value of $120,000 in annual recurring revenue. The deal is targeted for a close date of December 30th to conclude Q4. A technical demo was conducted with positive feedback, but two blockers remain: a 10% multi-year discount request from the procurement team and legal review of the data security addendum. Next steps involve sending revised pricing to the client and following up on the security checklist with the solutions architect.",
+        "next_steps": [
+            "Approval of the security checklist and pricing tier",
+            "Move to contract signature next week"
+        ],
+        "risks": [
+            "Procurement team's request for a 10% multi-year discount",
+            "Legal review of the data security addendum"
+        ]
+    }
+}
 
